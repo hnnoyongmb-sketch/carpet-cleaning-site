@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carpet Cleaning Service</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; }
+    header { background:#0077b6; color:white; padding:20px; text-align:center; }
+    nav a { color:white; margin:0 15px; text-decoration:none; font-weight:bold; }
+    section { padding:40px 20px; max-width:1000px; margin:auto; }
+    h1,h2 { color:#0077b6; }
+    .btn { background:#0077b6; color:white; padding:10px 20px; text-decoration:none; border-radius:5px; }
+    .services { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .service-box { border:1px solid #ddd; border-radius:10px; padding:20px; text-align:center; }
+    footer { background:#333; color:white; text-align:center; padding:20px; margin-top:40px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Fresh & Clean Carpets</h1>
+    <p>Professional Carpet Cleaning Service in Your City</p>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="hero" style="text-align:center;">
+    <h2>Bring Life Back to Your Carpets!</h2>
+    <p>Deep steam cleaning • Stain removal • Fast drying • Eco-friendly</p>
+    <a href="#contact" class="btn">Book Now</a>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service-box">
+        <h3>Residential Cleaning</h3>
+        <p>Perfect for homes and apartments.</p>
+      </div>
+      <div class="service-box">
+        <h3>Commercial Cleaning</h3>
+        <p>Offices, showrooms & business carpets.</p>
+      </div>
+      <div class="service-box">
+        <h3>Stain Removal</h3>
+        <p>We remove tough stains safely & effectively.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <h2>Pricing</h2>
+    <ul>
+      <li>1 Room – ৳1200</li>
+      <li>2 Bedroom Apartment – ৳2300</li>
+      <li>3 Bedroom House – ৳3300</li>
+      <li>Sofa Cleaning (3-seater) – ৳900</li>
+    </ul>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>We are professional carpet cleaners with eco-friendly solutions and modern equipment. 
+    Our goal is to give you clean, healthy carpets that look and feel fresh again.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <label>Name:</label><br>
+      <input type="text" name="name" required><br><br>
+      <label>Phone:</label><br>
+      <input type="text" name="phone" required><br><br>
+      <label>Message:</label><br>
+      <textarea name="message" rows="5"></textarea><br><br>
+      <button type="submit" class="btn">Send</button>
+    </form>
+    <p>📞 Call: +8801XXXXXXXXX</p>
+    <p>📍 Address: Your Location</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Fresh & Clean Carpets. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
